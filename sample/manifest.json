@@ -1,0 +1,25 @@
+{
+ "name": "مدرب الاستماع والمحادثة (تجربة)",
+ "short_name": "مدرب الاستماع",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "dir": "rtl",
+ "lang": "ar",
+ "background_color": "#0D1117",
+ "theme_color": "#0D1117",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
